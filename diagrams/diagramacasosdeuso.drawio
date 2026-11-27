@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="NprNZVxQ1RgH3Qaq5cwb">
+    <mxGraphModel dx="1458" dy="788" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="KgJbymYIa366eglbsPg1-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Usuario" vertex="1">
+          <mxGeometry height="60" width="30" x="130" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-2" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="180" y="80" as="sourcePoint" />
+            <mxPoint x="230" y="30" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Se registra" vertex="1">
+          <mxGeometry height="50" width="150" x="230" as="geometry" />
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-4" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="180" y="80" as="sourcePoint" />
+            <mxPoint x="240" y="80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Inicia sesión" vertex="1">
+          <mxGeometry height="50" width="150" x="240" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-6" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="180" y="80" as="sourcePoint" />
+            <mxPoint x="250" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Compra bono" vertex="1">
+          <mxGeometry height="50" width="150" x="240" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-8" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="180" y="80" as="sourcePoint" />
+            <mxPoint x="240" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Reservar pista" vertex="1">
+          <mxGeometry height="50" width="150" x="230" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-11" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Personal administrativo" vertex="1">
+          <mxGeometry height="60" width="30" x="690" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-12" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="590" y="260" as="sourcePoint" />
+            <mxPoint x="660" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Registra pago manual" vertex="1">
+          <mxGeometry height="50" width="150" x="490" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-14" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="580" y="320" as="sourcePoint" />
+            <mxPoint x="660" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Registra al usuario" vertex="1">
+          <mxGeometry height="50" width="150" x="460" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-16" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="660" y="370" as="sourcePoint" />
+            <mxPoint x="570" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Hacer reserva de pista" vertex="1">
+          <mxGeometry height="50" width="150" x="430" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-18" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="660" y="370" as="sourcePoint" />
+            <mxPoint x="570" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-19" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Cancelar reserva" vertex="1">
+          <mxGeometry height="50" width="150" x="430" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-20" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Bloquear horario" vertex="1">
+          <mxGeometry height="50" width="150" x="490" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-21" edge="1" parent="1" source="KgJbymYIa366eglbsPg1-20" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="650" y="240" as="sourcePoint" />
+            <mxPoint x="660" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-22" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Ver pistas disponibles" vertex="1">
+          <mxGeometry height="50" width="150" x="240" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="KgJbymYIa366eglbsPg1-23" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="KgJbymYIa366eglbsPg1-22" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="180" y="80" as="sourcePoint" />
+            <mxPoint x="260" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
