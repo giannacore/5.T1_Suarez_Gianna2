@@ -1,0 +1,12 @@
+# 1. Analysis of the dossier
+
+<!-- Type: Contradiction or Gap. Find at least six. -->
+
+| # | Type | Description (who says what) | Question (to whom) | Assumption and why |
+|---|------|-----------------------------|--------------------|--------------------|
+| 1 | Gap | Marta dice que los residentes pagan 4 euros en vez de 8 y que eso se puede ver en el padrón pero no sabe cómo ver el padrón. | Preguntaría a Marta ¿cómo podremos comprobar si una persona está empadronada? |El sistema se conectará con una API al sistema del ayuntamiento para poder comprobarlo en el momento. |
+| 2 | Contradiction | Marta dice que hay que la app estará alojada en la nube para ahorrar; pero Pedro dice que hay que instalarla en los servidores locales del ayuntamiento con Linux para mayor control. | Preguntar a Marta y a Pedro: ¿Dónde se hará finalmente?| Al final se hará en los servidores del ayuntamiento ya que Marta no se entera de mucho de lo que conviene en cuanto a tecnología.|
+| 3 | Gap | Javier dice que los clubs y escuelas municipales tienen horarios tienen horarios fijos y que el sistema no debe dejar reservar esa hora.| Preguntar a Javier ¿cómo pueden bloquear esas horas para que el sistema no deje reservarlos.| Introducir las horas en el sistema para marcarlos como no disponibles y bloquearlos automáticamente.|
+| 4 | Gap | En teoría en el bono de 10 usos, sólo te deja tener 2 reservas activas y el usuario no debe poder cancelar, pero tampoco dice qué pasa cuando un usuario intenta reservar y ya tiene 2 reservas activas.| Preguntar a Pedro ¿qué debe aparecer cuando un usuario intenta rservar si ya tiene 2 reservas activas?| El sistema bloqueará la acción que le permite al usuario reservar una vez ya tenga esas 2 activas. |
+| 5 | Contradiction | Marta dice que las pistas se pueden reservar por 1 hora y Javier dice que las pistas de tenis se alquilan 1 hora y media.| Preguntar a Marta y a Javier ¿qué duración tendrá la reserva? | Se filtrará por actividades y si reservan una pista de tenis, será de 1 hora y media y, en caso de reservar la pista de furbol o pádel se reservará 1 hora. |
+| 6 | Gap | Lucía dice que las personas mayores suelen pagar en metálico pero no especifica cómo se verá esto reflejado en la web| Preguntara a Pedro ¿cómo haremos para que una vez pagado salga ese hueco reservado en la web? | Que los administrativos tengan acceso a la app y registren manualmente la reserva. |
