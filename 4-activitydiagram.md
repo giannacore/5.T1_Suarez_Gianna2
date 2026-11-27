@@ -1,0 +1,1 @@
+![Use case diagram](diagrams/activitydiagram.drawio.png)
