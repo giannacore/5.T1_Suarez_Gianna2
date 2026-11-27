@@ -1,1 +1,1 @@
-![Use case diagram](diagrams/diagramaactividades.drawio.png)
+![Diagrama Actividades](diagrams/diagramaactividades.drawio.png)
